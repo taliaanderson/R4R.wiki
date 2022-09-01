@@ -1,0 +1,3 @@
+# My first journal entry for R4R
+
+Some text to be edited...
