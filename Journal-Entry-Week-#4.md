@@ -1,0 +1,5 @@
+## Foss Week 3
+Last week we continued to discuss data management and the FAIR and CARE principles. It was helpful to review the full data life cycle and to think about how data management should be considered throughout the entire research process. The balance we have continued to talk about in terms of organization vs. doing research is also important. It would be easy for me to spend all of my time focused on organization of data, but that would be impractical and it highlights the need to identify a few key tools that can facilitate better organization and data management in my research. A data management plan could be one of them.
+
+## What I'd like to apply in my work
+Moving forward, I plan to evaluate the data management plan that is associated with the NSF grant that I am working on to ensure that we are complying with what was initially described, but also to improve parts where I see opportunities for better incorporating the FAIR and CARE principles. I also plan to create another back-up of my data (I currently only have it backed up on a hard drive).
