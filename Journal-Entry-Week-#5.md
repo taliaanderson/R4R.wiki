@@ -1,0 +1,5 @@
+## Foss Week 4
+Documentation and communication have been the most familiar topics to me so far in the FOSS course. Internally, the lab I am part of uses Slack for most communication. While I do use "Science Twitter" to learn about new research, I do not regularly communicate about the projects I am working on in that format. The main ways information is available about my research is through publications and my personal website: https://taliaanderson.github.io/. 
+
+## What I'd like to apply in my work
+While some documentation and communication practices are part of my research, I would like to be better about keeping things like my website up to date. I'd also like to be better at implementing some sort of version control in my research. Most of my writing does include some kind of version control, but I am currently running models on the hpc and think I need a better system for organization and version control. 
